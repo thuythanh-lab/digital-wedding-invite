@@ -57,11 +57,12 @@ RSVP platform → finish flag.
 
 ### Invitation links (admin) and RSVP (status)
 
-**Admin page (local only):** run `bun run dev`, open
-<http://localhost:5174/admin/>. Enter the real website address once
+**Admin page:** <https://thuythanh-lab.github.io/digital-wedding-invite/admin/>
+(published on request — no password, not indexed by search engines; only the
+page is public, the guest list never leaves your browser) or, locally,
+`bun run dev` → <http://localhost:5174/admin/>. Enter the real website address once
 (`ĐƯỜNG DẪN WEBSITE THIỆP CƯỚI`, https only, GitHub Pages sub-paths OK), then a
-guest name → **TẠO LINK** → **SAO CHÉP LINK**. The page is *not* in the
-production build (`dist/` never contains it). Its guest list lives only in that
+guest name → **TẠO LINK** → **SAO CHÉP LINK**. Its guest list lives only in that
 browser's localStorage — use **XUẤT CSV** (UTF-8, opens in Excel) to back it up.
 
 - Personal link: `<site>?khach=<name>&id=<guest id>` → *“ANH TUẤN, SẴN SÀNG CHƯA?”*.

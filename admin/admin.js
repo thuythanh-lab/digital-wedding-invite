@@ -73,7 +73,8 @@ function normaliseBase(raw) {
 }
 
 const personalUrl = (g) => (base ? `${base}?khach=${encodeURIComponent(g.name)}&id=${g.id}` : '');
-const previewUrl = (g) => `${location.origin}/?khach=${encodeURIComponent(g.name)}&id=${g.id}`; // this computer
+// the invitation next to this page (…/admin/ → …/): works on localhost and on GitHub Pages
+const previewUrl = (g) => `${new URL('../', location.href).href}?khach=${encodeURIComponent(g.name)}&id=${g.id}`;
 
 async function copy(text, toastEl) {
   let ok = false;

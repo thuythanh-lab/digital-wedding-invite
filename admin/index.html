@@ -8,16 +8,17 @@
   </head>
   <body>
     <!--
-      LOCAL-ONLY admin page (served by `bun run dev` at http://localhost:5174/admin/).
-      It is NOT part of the production build, so the guest list is never published.
-      The guest list is kept in this browser's localStorage — export CSV to back it up.
+      Admin page: http://localhost:5174/admin/ (dev) and, on request, published at
+      https://thuythanh-lab.github.io/digital-wedding-invite/admin/ (no password, noindex).
+      Only the page is published — the guest list is kept in this browser's
+      localStorage and never sent anywhere; export CSV to back it up.
     -->
     <main class="adm">
       <header class="adm-head">
         <h1>QUẢN LÝ THIỆP CƯỚI</h1>
         <p class="sub">MINH &amp; THỦY — 24.12.2026</p>
         <p class="local-warn" id="local-warn" hidden>
-          ⚠ Trang quản lý chỉ nên mở trên máy tính của bạn (localhost). Đừng đưa trang này lên website.
+          Danh sách khách chỉ lưu trên trình duyệt này (không gửi lên website). Hãy dùng XUẤT CSV để lưu bản sao.
         </p>
       </header>
 

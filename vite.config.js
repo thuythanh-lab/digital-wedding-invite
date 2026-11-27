@@ -84,6 +84,9 @@ export default defineConfig({
     assetsInlineLimit: 0,
     chunkSizeWarningLimit: 1600,
     rollupOptions: {
+      // the invitation + the admin page for making personal links (published at
+      // …/admin/ on request; no guest data is stored on the server — see admin/)
+      input: { main: path.resolve('index.html'), admin: path.resolve('admin/index.html') },
       output: { manualChunks: { phaser: ['phaser'] } },
     },
   },
